@@ -1,0 +1,55 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Main layout */
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Route content expands */
+.content {
+  flex: 1;
+}
+
+.footer {
+    width: 100%;
+    background-color: #020617;
+    color: #e5e7eb;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+}
+
+
+
+
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.pagination {
+    gap: 8px;
+}
+
+.page-link {
+    border-radius: 50px !important;
+    min-width: 38px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.page-item.active .page-link {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    border: none;
+}
+
+.page-item .page-link:hover {
+    background-color: #e7ecff;
+}
